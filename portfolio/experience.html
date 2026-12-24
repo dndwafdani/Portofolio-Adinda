@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experience · Dr. Adinda Wafdani Putri</title>
+<meta name="claude:search" content="Experience page of a doctor's portfolio: a clay doctor walks along a road past each workplace as you scroll, most recent first.">
+<meta name="theme-color" content="#ffc83d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;900&family=Figtree:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body class="experience">
+<header>
+  <a class="brand" href="index.html">Dr. Adinda Wafdani Putri</a>
+  <nav aria-label="Main">
+    <button type="button" class="menu" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+    <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="clinical-practice.html">Clinical Practice</a></li>
+        <li><a href="experience.html" aria-current="page">Experience</a></li>
+        <li><a href="credentials.html">Credentials</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<canvas id="clay" aria-hidden="true"></canvas>
+<main>
+<section data-scene class="hero">
+  <div class="copy" data-speed=".12">
+    <h1>The road so far.</h1><p>My clinical roles, most recent first. Scroll to walk back along the road.</p><a class="btn" href="#aic">Start walking</a>
+  </div>
+</section>
+<section data-scene id="aic">
+  <div class="copy card" data-speed=".12">
+    <p class="when">June 2024 – April 2026</p><h2>General Practitioner</h2><p class="place">AIC Medical Clinic</p><ul class="dots"><li>Provided outpatient general practice consultations, preventive care and medical check-up services.</li><li>Conducted adult vaccination services and patient counselling.</li></ul>
+  </div>
+</section>
+<section data-scene>
+  <div class="copy card" data-speed=".12">
+    <p class="when">2021 – 2023</p><h2>Medical Doctor, Inpatient Services</h2><p class="place">Tzu Chi Hospital, Pantai Indah Kapuk</p><ul class="dots"><li>Provided clinical care for hospitalised patients in general wards, high-dependency care (HCU) and intensive care (ICU).</li><li>Collaborated with multidisciplinary clinical teams in inpatient management.</li></ul>
+  </div>
+</section>
+<section data-scene>
+  <div class="copy card" data-speed=".12">
+    <p class="when">2020 – 2021</p><h2>Medical Doctor</h2><p class="place">RS Darurat Wisma Atlet</p><ul class="dots"><li>Provided medical care to hospitalised patients in an emergency hospital setting.</li></ul>
+  </div>
+</section>
+<section data-scene>
+  <div class="copy card" data-speed=".12">
+    <p class="when">October 2019 – August 2020</p><h2>Internship Doctor</h2><p class="place">RSUD Tebet, Puskesmas Manggarai Selatan and Puskesmas Kecamatan Tebet, Jakarta</p><ul class="dots"><li>Completed hospital and community primary care internship rotations.</li></ul>
+  </div>
+</section>
+<section data-scene>
+  <div class="copy card" data-speed=".12">
+    <p class="when">December 2018 – February 2019</p><h2>Clinical Clerkship</h2><p class="place">RSUD Kajen, Pekalongan, Central Java</p><p>Co-assistant.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <p>Dr. Adinda Wafdani Putri, general practitioner<br>Jakarta, Indonesia / Singapore</p>
+  <a class="next" href="credentials.html">Next: Credentials</a>
+  <button type="button" id="motion" class="quiet" hidden>Pause animation</button>
+</footer>
+<script src="js/menu.js"></script>
+<script type="module" src="js/experience.js"></script>
+</body>
+</html>
